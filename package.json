@@ -1,0 +1,9 @@
+{
+  "name": "nexus-os-worker",
+  "version": "1.0.0",
+  "private": true,
+  "main": "worker.js",
+  "dependencies": {
+    "@google/genai": "latest"
+  }
+}

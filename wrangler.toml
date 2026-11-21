@@ -1,0 +1,6 @@
+name = "nexus-os-worker"
+main = "worker.js"
+compatibility_date = "2026-03-01"
+
+[ai]
+binding = "AI"

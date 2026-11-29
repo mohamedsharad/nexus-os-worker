@@ -1,4 +1,4 @@
-﻿name: Deploy NEXUS OS Worker
+name: Deploy NEXUS OS Worker
 
 on:
 push:
